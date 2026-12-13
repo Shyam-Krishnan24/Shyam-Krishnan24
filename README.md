@@ -179,13 +179,46 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ---
 
-## 🌱 Currently Learning  
+## 🚀 Featured Projects 
 
-- Advanced ML   
-- Deep Learning
-- GenAI 
-- Data Structures & Algorithms (DSA)  
+### 🏬 1. [Store People Counter](https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project) | Computer Vision & Multi-Object Tracking
+Developed an automated people-counting system that transforms prerecorded CCTV footage into structured store occupancy and customer movement insights.
+  - **Problem Solved:** Reduces dependency on manual customer counting by automating people detection, tracking, and entrance/exit counting.
+  - **Computer Vision:** Implemented YOLOv8n with ONNX Runtime for person detection and a custom ByteTrack-style tracker for persistent object IDs.
+  - **Smart Counting:** Developed gate-line crossing detection, initial occupancy estimation, and duplicate/re-entry handling to track customer movement.
+  - **Analytics & Reporting:** Generates annotated videos, IN/OUT event logs, occupancy timelines, and CSV reports for store activity analysis.
+  - **Interactive Dashboard:** Built a Streamlit interface for video processing, visualization, and report downloads.
+  - **Evaluation:** Implemented manual-versus-automated event comparison with timestamp-based matching to assess counting performance.
 
+### 🏭 2. [Engine Quality Inspection & Workforce Management](https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project) | Ashok Leyland
+Developed a Manufacturing Execution System (MES) for **Ashok Leyland**, replacing paper-based engine inspection processes with a centralized digital workflow.
+  - **Digital Transformation:** Digitized manual, paper-based engine quality checks into structured, station-wise digital inspections with barcode tracking.
+  - **Quality Management:** Implemented pass/fail validation, inspection history, and checkpoint-based engine verification.
+  - **Workforce Management:** Built supervisor dashboards for worker allocation, station assignments, and temporary workforce management.
+  - **Process Optimization:** Developed break-request approvals and workforce coverage workflows to support uninterrupted assembly operations.
+
+### 3. 🤖 [Machine Learning Capstone Projects](https://github.com/Shyam-Krishnan24/Capstone-Project-) | Supervised & Unsupervised Learning
+Developed two end-to-end machine learning applications covering predictive analytics and behavioural segmentation.
+  - **Loan Approval Prediction:** Built a supervised classification system to predict loan approval outcomes using applicant financial and demographic information.
+  - **Music Listener Segmentation:** Applied K-Means clustering to identify distinct listener groups based on music consumption and listening behaviour.
+  - Performed data preprocessing, exploratory data analysis, feature engineering, model training, and evaluation.
+  - Integrated both ML applications with FastAPI backends and Streamlit interfaces.
+
+### 4. 📊 [Mutual Fund Analytics](https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics) | Bluestock Fintech Capstone Project (Internship)
+Developed an end-to-end financial analytics solution to transform Indian mutual fund datasets into actionable business and investment insights.
+  - **Data Engineering:** Built data ingestion, cleaning, validation, and SQLite database pipelines across 10 mutual fund datasets.
+  - **Financial Analytics:** Analyzed NAV trends, AUM growth, SIP inflows, investor behaviour, and portfolio composition.
+  - **Performance Evaluation:** Evaluated funds using CAGR returns, Sharpe Ratio, Sortino Ratio, Alpha, Beta, and Maximum Drawdown.
+  - **SQL Analytics:** Developed analytical queries to uncover fund performance, investor patterns, and market trends.
+  - **Business Intelligence:** Created an interactive Power BI dashboard with four analytical pages covering executive, fund performance, investor, and market analytics.
+
+### 5. 🎓 [Learn-Sync](https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24) | AI-Powered Multilingual Learning Platform | (National Level Hackathon Winning Project)
+Developed a browser-based learning extension to overcome language barriers in online education, making quality learning resources accessible to learners across different languages and abilities.
+  - **Multilingual Accessibility:** Translates video transcriptions into learners' preferred languages, making educational content accessible to non-native speakers and supporting deaf and hard-of-hearing learners.
+  - **AI-Powered RAG Assistant:** Built a Retrieval-Augmented Generation (RAG) pipeline for contextual doubt clarification directly within the learning platform, eliminating the need for external applications.
+  - **Intelligent Assessments:** Generates AI-powered quizzes with adjustable difficulty levels (Easy, Medium, Hard) to evaluate learning outcomes.
+  - **Learning Analytics:** Developed a dashboard to track assessment results, identify knowledge gaps, and highlight areas for improvement.
+  - **Data Management:** Integrated SQLite and vector database storage with unique video identifiers for transcription retrieval.
 
 ---
 
