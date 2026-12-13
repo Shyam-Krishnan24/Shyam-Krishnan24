@@ -326,40 +326,38 @@ Developed a browser-based learning extension to overcome language barriers in on
 
 ## 🚀 Featured Projects
 
-
-
 <table>
   <tr>
-    <td>
+    <td width="50%">
       <a href="https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=AI-ML_Capstone_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=AI-ML_Capstone_Project&description_lines=3&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
       </a>
     </td>
-    <td>
+    <td width="50%">
       <a href="https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Ashok-Leyland_Self_Digitalisation_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Ashok-Leyland_Self_Digitalisation_Project&description_lines=3&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
       </a>
     </td>
   </tr>
   <tr>
-    <td>
+    <td width="50%">
       <a href="https://github.com/Shyam-Krishnan24/Capstone-Project-">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Capstone-Project-&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Capstone-Project-&description_lines=3&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
       </a>
     </td>
-    <td>
+    <td width="50%">
       <a href="https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Mutual_Fund_Analytics&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Mutual_Fund_Analytics&description_lines=3&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
       </a>
     </td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Learn-Sync&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+    <td colspan="2" align="center">
+      <a href="https://github.com/Shyam-Krishnan24/Learn-Sync">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Learn-Sync&description_lines=3&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
       </a>
     </td>
-    <td></td>
   </tr>
 </table>
+
 
