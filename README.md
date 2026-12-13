@@ -3,7 +3,7 @@
   👋 Hi, I'm <span>Shyaam Krishnan R </span>
 </h1>
 <h3 align="center">
-  Data Scientist&nbsp; • &nbsp;AI/ML Engineer&nbsp; • &nbsp;Software Engineer 
+  Data Scientist&nbsp; • &nbsp;AI/ML Engineer&nbsp; • &nbsp;Software Developer 
 </h3>
 <h4 align="center">
   🚀 Open to Internships  |  🚀 Open to Work
@@ -24,11 +24,11 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 ## 🛠️ Technical Skills  
 
 
-### 1. 👨‍💻 Programming Languages
+#### 1. 👨‍💻 Programming Languages
 
 ![Programming Languages](https://skill-icons-v2.vercel.app/api/icons?i=python,javascript&theme=dark)
 
-### 2. 📊 Data Science & Analytics
+#### 2. 📊 Data Science & Analytics
 
 **Libraries & Visualization Tools**
 
@@ -44,8 +44,10 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 - Feature Engineering
 - Statistical Analysis
 - Data Visualization
+- Dashboard Creation  
+- Statistical Analysis  
 
-### 3. 🤖 Machine Learning & Deep Learning
+#### 3. 🤖 Machine Learning & Deep Learning
 
 **Frameworks & Libraries**
 
@@ -69,7 +71,7 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 - Computer Vision
 - Generative Models
 
-### 4. 🧠 Generative AI (LLM & RAG)
+#### 4. 🧠 Generative AI (LLM & RAG)
 
 **Technologies & Frameworks**
 
@@ -87,78 +89,93 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 - Context Retrieval
 - LLM Integration
 
-### 5. 🗄️ Databases & Data Platforms
+#### 5. 🗄️ Databases & Data Platforms
 
 ![Databases](https://skill-icons-v2.vercel.app/api/icons?i=mysql,mongodb,sqlite,firebase,sqlserver,databricks&theme=dark)
 
-### 6. 🌐 Web Development & Frameworks
+#### 6. 🌐 Web Development & Frameworks
 
 ![Web Development](https://skill-icons-v2.vercel.app/api/icons?i=html,css,javascript,react,nodejs,bootstrap,tailwindcss&theme=dark)
 
 **Web Technologies:** REST API
 
-### 7. ☁️ Cloud & DevOps
+#### 7. ☁️ Cloud & DevOps
 
 ![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,vercel&theme=dark)
 
-### 8. 🛠️ Development Tools & Design
+#### 8. 🛠️ Development Tools & Design
 
 ![Development Tools](https://skill-icons-v2.vercel.app/api/icons?i=git,github,vscode,pycharm,jupyter,figma,canva&theme=dark)
 
 **Additional Tools:** Google Colab, Framer
 
-### 9. 📊 Analytics Skills  
-- Data Cleaning & Transformation  
-- Dashboard Creation  
-- Basic Statistical Analysis  
-- Machine Learning Fundamentals  
-
-### 10.💡 Soft Skills
+#### 9.💡 Soft Skills
 
 - Problem-Solving
 - Critical Thinking
 - Team Collaboration
 - Communication
+
 ---
 
 ## 🚀 What I Do  
 
-- Build and explore full stack web development projects (currently in the learning stage).  
-- Develop interactive dashboards and perform data analysis to extract meaningful insights.  
-- Designed an intermediate-level Excel interactive dashboard analyzing job market trends, documented in my repository [Job_Market_Analysis](https://github.com/Shyam-Krishnan24/Job_Market_Analysis-PX--001-)
-- Work with SQL and SQL Server for data querying and structured data management.  
-- Apply a problem-solving mindset to both development and analytics tasks.  
-- Continuously improve my skills in React.js and Node.js to strengthen full stack capabilities.  
+- Transform business requirements and real-world problems into scalable, reliable, and user-focused technology solutions.
+- Build data-driven solutions that turn complex datasets into actionable insights and support informed business decisions.
+- Engineer end-to-end Machine Learning and AI solutions, from data processing and model development to evaluation and deployment.
+- Develop intelligent applications powered by Generative AI, LLMs, and RAG architectures to enhance automation, information retrieval, and decision-making.
+- Design application architectures and system workflows with a focus on scalability, maintainability, performance, and reliability.
+- Develop and integrate backend services, REST APIs, databases, and modern frontend applications to deliver cohesive software products.
+- Apply software engineering principles, efficient data management, and thoughtful architectural decisions to build maintainable systems.
+- Focus on delivering measurable outcomes through automation, optimized workflows, improved system performance, and practical problem-solving.
 
 ---
 
 ## 🏆 Achievements & Certifications  
 
 ### 🥇 Achievements  
-- Winner of 5 Symposium Technical Events:
+- Winner of 6 Symposium Technical Events:
   - Ist prize in Pixel Perfect event at Trojans (Chennai Institue of Technology)
   - IInd prize in Data Whiz event at Invente'25 (Shiv Nadar University)
   - Ist prize in Code Board event at CONDSCENA–CYBERTRIX (St. Joseph Engineering College) 
   - Ist Prize in MindSparkX event at TechXAura symposium (Sriram Engineering College)
   - IInd Prize in BorderDecrypt event at Celista'26 symposium (Meenakshi Sundararajan Engineering College)
   - IInd prize in Data Whiz event at Invente'26 (Shiv Nadar University)
-- Domain Winner for EdTech Domain at Craftathon Hackathon (Gandhinagar University)
+  - IInd prize in Data Whiz event at Invente'26 (Shiv Nadar University)
+- Domain Winner for EdTech Domain at Craftathon National Level Hackathon (Gandhinagar University)
 - Citation Certificate for performance in Kruu Grasp Hackathon'26 
-- Coordinator of the Data Science Club  
+- Coordinator of the Data Science Club in College'24-26  
 - Pursuing UG Honours Degree
 - SkillRack: Problem Solving with 300+ Problems Solved
 
+### 📜 Certifications
 
-### 📜 Certifications  
-- IBM – Python for Data Science  
-- IBM – Data Fundamentals
-- Meta -- Introduction to Front-End Development
-- NPTEL -- Data Analysis & Decision Making
-- SkillRack – Python Certification  
-- SkillRack – SQL Certification  
-- LetsUpgrade – Excel Certification
-- LetsUpgrade – N8N Automation
-- NPTEL – Software Testing  
+<table>
+  <tr>
+    <td><strong>IBM</strong> – <em>Python for Data Science</em></td>
+    <td><strong>IBM</strong> – <em>Data Fundamentals</em></td>
+  </tr>
+  <tr>
+    <td><strong>Meta</strong> – <em>Introduction to Front-End Development</em></td>
+    <td><strong>NPTEL</strong> – <em>Data Analysis & Decision Making</em></td>
+  </tr>
+  <tr>
+    <td><strong>SkillRack</strong> – <em>Python Certification</em></td>
+    <td><strong>SkillRack</strong> – <em>SQL Certification</em></td>
+  </tr>
+  <tr>
+    <td><strong>LetsUpgrade</strong> – <em>Excel Certification</em></td>
+    <td><strong>LetsUpgrade</strong> – <em>n8n Automation</em></td>
+  </tr>
+  <tr>
+    <td><strong>NPTEL</strong> – <em>Software Testing</em></td>
+    <td><strong>HackerRank</strong> – <em>Software Engineer Intern</em></td>
+  </tr>
+  <tr>
+    <td><strong>HackerRank</strong> – <em>SQL</em></td>
+    <td><strong>GUVI</strong> – <em>Gen AI Engineering</em></td>
+  </tr>
+</table>
 
 ---
 
