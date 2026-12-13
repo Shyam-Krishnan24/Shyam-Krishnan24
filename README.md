@@ -23,7 +23,6 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ## 🛠️ Technical Skills  
 
-
 #### 1. 👨‍💻 Programming Languages
 
 ![Programming Languages](https://skill-icons-v2.vercel.app/api/icons?i=python,javascript&theme=dark)
@@ -281,6 +280,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 
 > ##  ♟️ Fun Fact:
 > Outside of coding and data analytics, I enjoy playing chess. Currently **1050+ Blitz ELO**, practicing strategy both on the board and in code.
+
 ---
 
 ## 🌐 Socials:
@@ -288,17 +288,24 @@ Developed a browser-based learning extension to overcome language barriers in on
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
 
+---
+
 # 📊 GitHub Stats:
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shyam-Krishnan24&theme=dark)
 ![GitHub Streak](https://github-readme-stats.vercel.app/api?username=Shyam-Krishnan24&show_icons=true&theme=radical)
 
+---
 
 # 🧠 LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/shyaam24?theme=dark&font=Baloo&ext=contest&v=2)
 
+---
+
 # HackerRank
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/alpharsk7)
+
+---
 
 # 📈 GitHub Contribution Graph
 
@@ -306,12 +313,16 @@ Developed a browser-based learning extension to overcome language barriers in on
 ---
 [![](https://visitcount.itsvg.in/api?id=Shyam-Krishnan24&icon=0&color=0)](https://visitcount.itsvg.in)
 
+---
+
 ## 📫 Contact Me
 
 - 📧 **Email:** [r.shyamkrishnan24@gmail.com](mailto:r.shyamkrishnan24@gmail.com)
 - 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan/)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
 - 🎮 **Discord:** [shyaam2412](https://discord.com/users/1483503647173251205)
+
+---
 
 ## 🚀 Featured Projects
 
