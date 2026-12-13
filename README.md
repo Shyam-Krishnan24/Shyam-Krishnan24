@@ -1,8 +1,13 @@
 
-# 👋 Hi, I'm R. Shyaam Krishnan! – Data Scientist | Software Engineer
-🚀 Open to Internships  
-🚀 Open to Work
-
+<h1 align="center">
+  👋 Hi, I'm <span>Shyaam Krishnan R </span>
+</h1>
+<h3 align="center">
+  Data Scientist&nbsp; • &nbsp;AI/ML Engineer&nbsp; • &nbsp;Software Engineer 
+</h3>
+<h4 align="center">
+  🚀 Open to Internships  |  🚀 Open to Work
+</h4>
 
 ---
 
@@ -18,42 +23,97 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ## 🛠️ Technical Skills  
 
-### 💻 Programming Languages  
-- Languages :Python, MySQL ,JavaScript   
 
-### ⚙️ Frameworks & Libraries  
-- React.js (Currently Learning)  Node.js (Currently Learning) <img align="right" alt="Coding" width="350" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHp4ZGIwamtqMXZrNTVyczl4aHhrcnhmNzZzZ3pjZWQ0b2F5ZWZjZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif">
-- Pandas  ,NumPy ,Matplotlib  ,Scikit-learn  ,TensorFlow 
+### 1. 👨‍💻 Programming Languages
 
-### 🗃️ Databases  
-- SQL  
-- SQL Server  
-- MangoDB (Learning)
-  
-### 🛠️ Development Tools  
-- Jupyter Notebook  
-- Google Colab
-- Visual Studio Code
-- Pycharm
-- Github
-- Figma
-- Canva
-  
-## 📊 Data Analytics & Visualization  
+![Programming Languages](https://skill-icons-v2.vercel.app/api/icons?i=python,javascript&theme=dark)
 
-### 📈 Visualization Tools  
-- Power BI  
-- Tableau  
-- Microsoft Excel  
+### 2. 📊 Data Science & Analytics
 
-### 📊 Analytics Skills  
+**Libraries & Visualization Tools**
+
+![Data Science Libraries](https://skill-icons-v2.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scipy,pbi,tableau,excel&theme=dark)
+
+**Data Science Skills**
+- Linear Algebra
+- Probability & Statistics
+- Hypothesis Testing
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Transformation
+- Data Preprocessing
+- Feature Engineering
+- Statistical Analysis
+- Data Visualization
+
+### 3. 🤖 Machine Learning & Deep Learning
+
+**Frameworks & Libraries**
+
+![ML Frameworks](https://skill-icons-v2.vercel.app/api/icons?i=scikitlearn,tensorflow,pytorch,opencv&theme=dark)
+
+**Machine Learning Skills**
+- Model Development
+- Model Training & Validation
+- Model Evaluation
+- Model Optimization
+- Feature Engineering
+- Time Series Analysis
+- Model Serialization (Pickle, Joblib)
+- Model Deployment (FastAPI)
+
+**Deep Learning & AI Concepts**
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Natural Language Processing (NLP)
+- Computer Vision
+- Generative Models
+
+### 4. 🧠 Generative AI (LLM & RAG)
+
+**Technologies & Frameworks**
+
+![Generative AI](https://skill-icons-v2.vercel.app/api/icons?i=huggingface,langchain,ollama,pinecone&theme=dark)
+
+**Additional Technologies:** Transformers, Embeddings, Vector Databases (ChromaDB, Pinecone)
+
+**Generative AI Skills**
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Semantic Search
+- Vector Search
+- Embedding Generation
+- Context Retrieval
+- LLM Integration
+
+### 5. 🗄️ Databases & Data Platforms
+
+![Databases](https://skill-icons-v2.vercel.app/api/icons?i=mysql,mongodb,sqlite,firebase,sqlserver,databricks&theme=dark)
+
+### 6. 🌐 Web Development & Frameworks
+
+![Web Development](https://skill-icons-v2.vercel.app/api/icons?i=html,css,javascript,react,nodejs,bootstrap,tailwindcss&theme=dark)
+
+**Web Technologies:** REST API
+
+### 7. ☁️ Cloud & DevOps
+
+![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,vercel&theme=dark)
+
+### 8. 🛠️ Development Tools & Design
+
+![Development Tools](https://skill-icons-v2.vercel.app/api/icons?i=git,github,vscode,pycharm,jupyter,figma,canva&theme=dark)
+
+**Additional Tools:** Google Colab, Framer
+
+### 9. 📊 Analytics Skills  
 - Data Cleaning & Transformation  
 - Dashboard Creation  
 - Basic Statistical Analysis  
 - Machine Learning Fundamentals  
----
 
-## 💡 Soft Skills
+### 10.💡 Soft Skills
 
 - Problem-Solving
 - Critical Thinking
@@ -119,35 +179,6 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 ## 🌐 Socials:
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/r-shyaam-krishnan/)
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
-
-# 💻 Tech Stack:
-
-## I Code in
-
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,react,nodejs,mongodb,mysql,sqlite" />
-
-
-## Cloud Platforms
-
-  <img src="https://skillicons.dev/icons?i=aws,vercel" />
-
-
-## Tools I Use
-![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,canva" />
-
-## Libraries And Frameworks
-
-<img src="https://skillicons.dev/icons?i=nodejs,react,matpotlib,numpy,tensorflow,pandas,opencv,scikit-learn,firebase,bootstrap" />
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 
 # 📊 GitHub Stats:
 
