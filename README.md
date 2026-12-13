@@ -286,6 +286,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 ## 🌐 Socials:
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/r-shyaam-krishnan/)
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
+[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
 
 # 📊 GitHub Stats:
 
@@ -310,6 +311,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 - 📧 **Email:** [r.shyamkrishnan24@gmail.com](mailto:r.shyamkrishnan24@gmail.com)
 - 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
+- 📫 **Discord:** [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
 
 ## 🚀 Featured Projects
 
