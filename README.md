@@ -327,13 +327,39 @@ Developed a browser-based learning extension to overcome language barriers in on
 ## 🚀 Featured Projects
 
 
-[![Store People Counter](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=AI-ML_Capstone_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project)
 
-[![Engine Quality Inspection & Workforce Management](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Ashok-Leyland_Self_Digitalisation_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project)
-
-[![Machine Learning Capstone Projects](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Capstone-Project-&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Capstone-Project-)
-
-[![Mutual Fund Analytics](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Mutual_Fund_Analytics&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics)
-
-[![Learn-Sync](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Learn-Sync&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24)
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=AI-ML_Capstone_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Ashok-Leyland_Self_Digitalisation_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Shyam-Krishnan24/Capstone-Project-">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Capstone-Project-&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Mutual_Fund_Analytics&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Learn-Sync&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+      </a>
+    </td>
+    <td></td>
+  </tr>
+</table>
 
