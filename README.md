@@ -30,64 +30,103 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 2. 📊 Data Science & Analytics
 
-**Libraries & Visualization Tools**
+- **2.1 Libraries & Visualization Tools**
 
 ![Data Science Libraries](https://skill-icons-v2.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scipy,pbi,tableau,excel&theme=dark)
 
-**Data Science Skills**
-- Linear Algebra
-- Probability & Statistics
-- Hypothesis Testing
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Transformation
-- Data Preprocessing
-- Feature Engineering
-- Statistical Analysis
-- Data Visualization
-- Dashboard Creation  
-- Statistical Analysis  
+- **2.2 Data Science Skills**
 
+<table>
+  <tr>
+    <td>Linear Algebra</td>
+    <td>Probability & Statistics</td>
+    <td>Hypothesis Testing</td>
+  </tr>
+  <tr>
+    <td>Exploratory Data Analysis (EDA)</td>
+    <td>Data Cleaning & Transformation</td>
+    <td>Data Preprocessing</td>
+  </tr>
+  <tr>
+    <td>Feature Engineering</td>
+    <td>Statistical Analysis</td>
+    <td>Data Visualization</td>
+  </tr>
+  <tr>
+    <td>Dashboard Creation</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+ 
 #### 3. 🤖 Machine Learning & Deep Learning
 
-**Frameworks & Libraries**
+- **3.1 Frameworks & Libraries**
 
 ![ML Frameworks](https://skill-icons-v2.vercel.app/api/icons?i=scikitlearn,tensorflow,pytorch,opencv&theme=dark)
 
-**Machine Learning Skills**
-- Model Development
-- Model Training & Validation
-- Model Evaluation
-- Model Optimization
-- Feature Engineering
-- Time Series Analysis
-- Model Serialization (Pickle, Joblib)
-- Model Deployment (FastAPI)
+- **3.2 Machine Learning Skills**
 
-**Deep Learning & AI Concepts**
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- Recurrent Neural Networks (RNN)
-- Natural Language Processing (NLP)
-- Computer Vision
-- Generative Models
+<table>
+  <tr>
+    <td>Model Development</td>
+    <td>Model Training & Validation</td>
+    <td>Model Evaluation</td>
+  </tr>
+  <tr>
+    <td>Model Optimization</td>
+    <td>Feature Engineering</td>
+    <td>Time Series Analysis</td>
+  </tr>
+  <tr>
+    <td>Model Serialization (Pickle, Joblib)</td>
+    <td>Model Deployment (FastAPI)</td>
+    <td></td>
+  </tr>
+</table>
+
+- **3.3 Deep Learning & AI Concepts**
+
+<table>
+  <tr>
+    <td>Artificial Neural Networks (ANN)</td>
+    <td>Convolutional Neural Networks (CNN)</td>
+    <td>Recurrent Neural Networks (RNN)</td>
+  </tr>
+  <tr>
+    <td>Natural Language Processing (NLP)</td>
+    <td>Computer Vision</td>
+    <td>Generative Models</td>
+  </tr>
+</table>
 
 #### 4. 🧠 Generative AI (LLM & RAG)
 
-**Technologies & Frameworks**
+**4.1 Technologies & Frameworks**
 
 ![Generative AI](https://skill-icons-v2.vercel.app/api/icons?i=huggingface,langchain,ollama,pinecone&theme=dark)
 
 **Additional Technologies:** Transformers, Embeddings, Vector Databases (ChromaDB, Pinecone)
 
-**Generative AI Skills**
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- Semantic Search
-- Vector Search
-- Embedding Generation
-- Context Retrieval
-- LLM Integration
+**4.2 Generative AI Skills**
+
+<table>
+  <tr>
+    <td>Large Language Models (LLMs)</td>
+    <td>Retrieval-Augmented Generation (RAG)</td>
+    <td>Prompt Engineering</td>
+  </tr>
+  <tr>
+    <td>Semantic Search</td>
+    <td>Vector Search</td>
+    <td>Embedding Generation</td>
+  </tr>
+  <tr>
+    <td>Context Retrieval</td>
+    <td>LLM Integration</td>
+    <td></td>
+  </tr>
+</table>
 
 #### 5. 🗄️ Databases & Data Platforms
 
@@ -101,7 +140,7 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 7. ☁️ Cloud & DevOps
 
-![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,vercel&theme=dark)
+![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,githubactions,vercel&theme=dark)
 
 #### 8. 🛠️ Development Tools & Design
 
@@ -111,10 +150,7 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 9.💡 Soft Skills
 
-- Problem-Solving
-- Critical Thinking
-- Team Collaboration
-- Communication
+  Problem-Solving | Critical Thinking | Team Collaboration | Communication
 
 ---
 
@@ -219,6 +255,27 @@ Developed a browser-based learning extension to overcome language barriers in on
   - **Intelligent Assessments:** Generates AI-powered quizzes with adjustable difficulty levels (Easy, Medium, Hard) to evaluate learning outcomes.
   - **Learning Analytics:** Developed a dashboard to track assessment results, identify knowledge gaps, and highlight areas for improvement.
   - **Data Management:** Integrated SQLite and vector database storage with unique video identifiers for transcription retrieval.
+
+---
+
+## 💼 Experience
+
+####  **1. 8 Queens Software Technologies** — AI/ML Intern
+- Worked on AI/ML projects involving model development and implementation.
+- Applied Machine Learning techniques to build, train, and evaluate models for practical problem-solving.
+
+#### **2. Bluestock Fintech** — Data Analyst Intern
+- Gained hands-on experience in data handling, analytical problem-solving, and making data-driven decisions with business context.
+- Performed data analysis and exploration to identify patterns, trends, and meaningful insights.
+- Worked on data cleaning, preprocessing, and transformation to improve data quality.
+- Applied statistical and analytical techniques to interpret data and support data-driven decision-making.
+- Gained practical exposure to translating analytical findings into business context.
+
+#### **3. DGI WORX** — Full Stack Developer Intern
+- Contributed to the development of the company's website using React.js and worked on a client-facing application.
+- Collaborated with the software testing team on Boox365, identifying critical bugs and highlighting product issues.
+- Contributed to the migration of **8 websites from PHP to React**, modernizing their technology stack and preparing them for Cloudflare deployment.
+- Gained practical exposure to the software development lifecycle, from development and testing to application modernization.
 
 ---
 
