@@ -23,7 +23,6 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ## 🛠️ Technical Skills  
 
-
 #### 1. 👨‍💻 Programming Languages
 
 ![Programming Languages](https://skill-icons-v2.vercel.app/api/icons?i=python,javascript&theme=dark)
@@ -281,23 +280,32 @@ Developed a browser-based learning extension to overcome language barriers in on
 
 > ##  ♟️ Fun Fact:
 > Outside of coding and data analytics, I enjoy playing chess. Currently **1050+ Blitz ELO**, practicing strategy both on the board and in code.
+
 ---
 
 ## 🌐 Socials:
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/r-shyaam-krishnan/)
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
+[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
+
+---
 
 # 📊 GitHub Stats:
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shyam-Krishnan24&theme=dark)
 ![GitHub Streak](https://github-readme-stats.vercel.app/api?username=Shyam-Krishnan24&show_icons=true&theme=radical)
 
+---
 
 # 🧠 LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/shyaam24?theme=dark&font=Baloo&ext=contest&v=2)
 
+---
+
 # HackerRank
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/alpharsk7)
+
+---
 
 # 📈 GitHub Contribution Graph
 
@@ -305,14 +313,27 @@ Developed a browser-based learning extension to overcome language barriers in on
 ---
 [![](https://visitcount.itsvg.in/api?id=Shyam-Krishnan24&icon=0&color=0)](https://visitcount.itsvg.in)
 
+---
+
 ## 📫 Contact Me
 
 - 📧 **Email:** [r.shyamkrishnan24@gmail.com](mailto:r.shyamkrishnan24@gmail.com)
-- 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan)
+- 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan/)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
+- 🎮 **Discord:** [shyaam2412](https://discord.com/users/1483503647173251205)
+
+---
 
 ## 🚀 Featured Projects
 
-![Job-Market-Analysis](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Job_Market_Analysis-PX--001-&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)
-![Health Innovator](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Health_Innovator&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)
-![Innovates](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Innovates&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&cache_seconds=0)
+
+[![Store People Counter](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=AI-ML_Capstone_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project)
+
+[![Engine Quality Inspection & Workforce Management](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Ashok-Leyland_Self_Digitalisation_Project&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project)
+
+[![Machine Learning Capstone Projects](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Capstone-Project-&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Capstone-Project-)
+
+[![Mutual Fund Analytics](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Mutual_Fund_Analytics&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics)
+
+[![Learn-Sync](https://github-readme-stats.vercel.app/api/pin/?username=Shyam-Krishnan24&repo=Learn-Sync&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff)](https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24)
+
