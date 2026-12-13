@@ -30,64 +30,103 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 2. 📊 Data Science & Analytics
 
-**Libraries & Visualization Tools**
+- **2.1 Libraries & Visualization Tools**
 
 ![Data Science Libraries](https://skill-icons-v2.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scipy,pbi,tableau,excel&theme=dark)
 
-**Data Science Skills**
-- Linear Algebra
-- Probability & Statistics
-- Hypothesis Testing
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Transformation
-- Data Preprocessing
-- Feature Engineering
-- Statistical Analysis
-- Data Visualization
-- Dashboard Creation  
-- Statistical Analysis  
+- **2.2 Data Science Skills**
 
+<table>
+  <tr>
+    <td>Linear Algebra</td>
+    <td>Probability & Statistics</td>
+    <td>Hypothesis Testing</td>
+  </tr>
+  <tr>
+    <td>Exploratory Data Analysis (EDA)</td>
+    <td>Data Cleaning & Transformation</td>
+    <td>Data Preprocessing</td>
+  </tr>
+  <tr>
+    <td>Feature Engineering</td>
+    <td>Statistical Analysis</td>
+    <td>Data Visualization</td>
+  </tr>
+  <tr>
+    <td>Dashboard Creation</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+ 
 #### 3. 🤖 Machine Learning & Deep Learning
 
-**Frameworks & Libraries**
+- **3.1 Frameworks & Libraries**
 
 ![ML Frameworks](https://skill-icons-v2.vercel.app/api/icons?i=scikitlearn,tensorflow,pytorch,opencv&theme=dark)
 
-**Machine Learning Skills**
-- Model Development
-- Model Training & Validation
-- Model Evaluation
-- Model Optimization
-- Feature Engineering
-- Time Series Analysis
-- Model Serialization (Pickle, Joblib)
-- Model Deployment (FastAPI)
+- **3.2 Machine Learning Skills**
 
-**Deep Learning & AI Concepts**
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- Recurrent Neural Networks (RNN)
-- Natural Language Processing (NLP)
-- Computer Vision
-- Generative Models
+<table>
+  <tr>
+    <td>Model Development</td>
+    <td>Model Training & Validation</td>
+    <td>Model Evaluation</td>
+  </tr>
+  <tr>
+    <td>Model Optimization</td>
+    <td>Feature Engineering</td>
+    <td>Time Series Analysis</td>
+  </tr>
+  <tr>
+    <td>Model Serialization (Pickle, Joblib)</td>
+    <td>Model Deployment (FastAPI)</td>
+    <td></td>
+  </tr>
+</table>
+
+- **3.3 Deep Learning & AI Concepts**
+
+<table>
+  <tr>
+    <td>Artificial Neural Networks (ANN)</td>
+    <td>Convolutional Neural Networks (CNN)</td>
+    <td>Recurrent Neural Networks (RNN)</td>
+  </tr>
+  <tr>
+    <td>Natural Language Processing (NLP)</td>
+    <td>Computer Vision</td>
+    <td>Generative Models</td>
+  </tr>
+</table>
 
 #### 4. 🧠 Generative AI (LLM & RAG)
 
-**Technologies & Frameworks**
+**4.1 Technologies & Frameworks**
 
 ![Generative AI](https://skill-icons-v2.vercel.app/api/icons?i=huggingface,langchain,ollama,pinecone&theme=dark)
 
 **Additional Technologies:** Transformers, Embeddings, Vector Databases (ChromaDB, Pinecone)
 
-**Generative AI Skills**
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- Semantic Search
-- Vector Search
-- Embedding Generation
-- Context Retrieval
-- LLM Integration
+**4.2 Generative AI Skills**
+
+<table>
+  <tr>
+    <td>Large Language Models (LLMs)</td>
+    <td>Retrieval-Augmented Generation (RAG)</td>
+    <td>Prompt Engineering</td>
+  </tr>
+  <tr>
+    <td>Semantic Search</td>
+    <td>Vector Search</td>
+    <td>Embedding Generation</td>
+  </tr>
+  <tr>
+    <td>Context Retrieval</td>
+    <td>LLM Integration</td>
+    <td></td>
+  </tr>
+</table>
 
 #### 5. 🗄️ Databases & Data Platforms
 
@@ -101,7 +140,7 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 7. ☁️ Cloud & DevOps
 
-![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,vercel&theme=dark)
+![Cloud and DevOps](https://skill-icons-v2.vercel.app/api/icons?i=aws,gcp,githubactions,vercel&theme=dark)
 
 #### 8. 🛠️ Development Tools & Design
 
@@ -111,10 +150,7 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 #### 9.💡 Soft Skills
 
-- Problem-Solving
-- Critical Thinking
-- Team Collaboration
-- Communication
+  Problem-Solving | Critical Thinking | Team Collaboration | Communication
 
 ---
 
@@ -179,13 +215,67 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ---
 
-## 🌱 Currently Learning  
+## 🚀 Featured Projects 
 
-- Advanced ML   
-- Deep Learning
-- GenAI 
-- Data Structures & Algorithms (DSA)  
+### 🏬 1. [Store People Counter](https://github.com/Shyam-Krishnan24/AI-ML_Capstone_Project) | Computer Vision & Multi-Object Tracking
+Developed an automated people-counting system that transforms prerecorded CCTV footage into structured store occupancy and customer movement insights.
+  - **Problem Solved:** Reduces dependency on manual customer counting by automating people detection, tracking, and entrance/exit counting.
+  - **Computer Vision:** Implemented YOLOv8n with ONNX Runtime for person detection and a custom ByteTrack-style tracker for persistent object IDs.
+  - **Smart Counting:** Developed gate-line crossing detection, initial occupancy estimation, and duplicate/re-entry handling to track customer movement.
+  - **Analytics & Reporting:** Generates annotated videos, IN/OUT event logs, occupancy timelines, and CSV reports for store activity analysis.
+  - **Interactive Dashboard:** Built a Streamlit interface for video processing, visualization, and report downloads.
+  - **Evaluation:** Implemented manual-versus-automated event comparison with timestamp-based matching to assess counting performance.
 
+### 🏭 2. [Engine Quality Inspection & Workforce Management](https://github.com/Shyam-Krishnan24/Ashok-Leyland_Self_Digitalisation_Project) | Ashok Leyland
+Developed a Manufacturing Execution System (MES) for **Ashok Leyland**, replacing paper-based engine inspection processes with a centralized digital workflow.
+  - **Digital Transformation:** Digitized manual, paper-based engine quality checks into structured, station-wise digital inspections with barcode tracking.
+  - **Quality Management:** Implemented pass/fail validation, inspection history, and checkpoint-based engine verification.
+  - **Workforce Management:** Built supervisor dashboards for worker allocation, station assignments, and temporary workforce management.
+  - **Process Optimization:** Developed break-request approvals and workforce coverage workflows to support uninterrupted assembly operations.
+
+### 3. 🤖 [Machine Learning Capstone Projects](https://github.com/Shyam-Krishnan24/Capstone-Project-) | Supervised & Unsupervised Learning
+Developed two end-to-end machine learning applications covering predictive analytics and behavioural segmentation.
+  - **Loan Approval Prediction:** Built a supervised classification system to predict loan approval outcomes using applicant financial and demographic information.
+  - **Music Listener Segmentation:** Applied K-Means clustering to identify distinct listener groups based on music consumption and listening behaviour.
+  - Performed data preprocessing, exploratory data analysis, feature engineering, model training, and evaluation.
+  - Integrated both ML applications with FastAPI backends and Streamlit interfaces.
+
+### 4. 📊 [Mutual Fund Analytics](https://github.com/Shyam-Krishnan24/Mutual_Fund_Analytics) | Bluestock Fintech Capstone Project (Internship)
+Developed an end-to-end financial analytics solution to transform Indian mutual fund datasets into actionable business and investment insights.
+  - **Data Engineering:** Built data ingestion, cleaning, validation, and SQLite database pipelines across 10 mutual fund datasets.
+  - **Financial Analytics:** Analyzed NAV trends, AUM growth, SIP inflows, investor behaviour, and portfolio composition.
+  - **Performance Evaluation:** Evaluated funds using CAGR returns, Sharpe Ratio, Sortino Ratio, Alpha, Beta, and Maximum Drawdown.
+  - **SQL Analytics:** Developed analytical queries to uncover fund performance, investor patterns, and market trends.
+  - **Business Intelligence:** Created an interactive Power BI dashboard with four analytical pages covering executive, fund performance, investor, and market analytics.
+
+### 5. 🎓 [Learn-Sync](https://github.com/Shyam-Krishnan24/Learn-Sync/tree/main/STARK_24) | AI-Powered Multilingual Learning Platform | (National Level Hackathon Winning Project)
+Developed a browser-based learning extension to overcome language barriers in online education, making quality learning resources accessible to learners across different languages and abilities.
+  - **Multilingual Accessibility:** Translates video transcriptions into learners' preferred languages, making educational content accessible to non-native speakers and supporting deaf and hard-of-hearing learners.
+  - **AI-Powered RAG Assistant:** Built a Retrieval-Augmented Generation (RAG) pipeline for contextual doubt clarification directly within the learning platform, eliminating the need for external applications.
+  - **Intelligent Assessments:** Generates AI-powered quizzes with adjustable difficulty levels (Easy, Medium, Hard) to evaluate learning outcomes.
+  - **Learning Analytics:** Developed a dashboard to track assessment results, identify knowledge gaps, and highlight areas for improvement.
+  - **Data Management:** Integrated SQLite and vector database storage with unique video identifiers for transcription retrieval.
+
+---
+
+## 💼 Experience
+
+####  **1. 8 Queens Software Technologies** — AI/ML Intern
+- Worked on AI/ML projects involving model development and implementation.
+- Applied Machine Learning techniques to build, train, and evaluate models for practical problem-solving.
+
+#### **2. Bluestock Fintech** — Data Analyst Intern
+- Gained hands-on experience in data handling, analytical problem-solving, and making data-driven decisions with business context.
+- Performed data analysis and exploration to identify patterns, trends, and meaningful insights.
+- Worked on data cleaning, preprocessing, and transformation to improve data quality.
+- Applied statistical and analytical techniques to interpret data and support data-driven decision-making.
+- Gained practical exposure to translating analytical findings into business context.
+
+#### **3. DGI WORX** — Full Stack Developer Intern
+- Contributed to the development of the company's website using React.js and worked on a client-facing application.
+- Collaborated with the software testing team on Boox365, identifying critical bugs and highlighting product issues.
+- Contributed to the migration of **8 websites from PHP to React**, modernizing their technology stack and preparing them for Cloudflare deployment.
+- Gained practical exposure to the software development lifecycle, from development and testing to application modernization.
 
 ---
 
