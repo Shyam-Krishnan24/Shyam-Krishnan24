@@ -156,14 +156,14 @@ I’m interested in building scalable, data-driven and AI-powered solutions acro
 
 ## 🚀 What I Do  
 
-- Transform business requirements and real-world problems into scalable, reliable, and user-focused technology solutions.
-- Build data-driven solutions that turn complex datasets into actionable insights and support informed business decisions.
-- Engineer end-to-end Machine Learning and AI solutions, from data processing and model development to evaluation and deployment.
-- Develop intelligent applications powered by Generative AI, LLMs, and RAG architectures to enhance automation, information retrieval, and decision-making.
-- Design application architectures and system workflows with a focus on scalability, maintainability, performance, and reliability.
-- Develop and integrate backend services, REST APIs, databases, and modern frontend applications to deliver cohesive software products.
-- Apply software engineering principles, efficient data management, and thoughtful architectural decisions to build maintainable systems.
-- Focus on delivering measurable outcomes through automation, optimized workflows, improved system performance, and practical problem-solving.
+- Turn business requirements and real-world problems into scalable, reliable, user-focused technology solutions.
+- Build data-driven solutions that turn complex datasets into actionable insights for informed business decisions.
+- Engineer end-to-end ML and AI solutions, from data processing and model development to evaluation and deployment.
+- Develop intelligent apps powered by Generative AI, LLMs, and RAG to enhance automation and decision-making.
+- Design scalable, maintainable, high-performance application architectures and reliable system workflows.
+- Build backend services, REST APIs, databases, and modern frontends that come together as cohesive products.
+- Apply sound engineering principles, efficient data management, and smart architecture for maintainable systems.
+- Deliver measurable outcomes through automation, optimized workflows, and practical problem-solving.
 
 ---
 
