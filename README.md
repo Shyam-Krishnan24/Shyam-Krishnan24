@@ -361,3 +361,27 @@ Developed a browser-based learning extension to overcome language barriers in on
 </table>
 
 
+---
+
+<div align="center">
+
+## 🤝 LET'S CONNECT
+
+<p>Open to exciting opportunities, collaborations, and conversations around technology and innovation.</p>
+
+<a href="mailto:r.shyamkrishnan24@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/r-shyaam-krishnan/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://discord.com/users/1483503647173251205">
+  <img src="https://img.shields.io/badge/Discord-Let's%20Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+</a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=THANK+YOU+FOR+VISITING!;KEEP+LEARNING.+KEEP+BUILDING.;SEE+YOU+AROUND!" alt="Animated closing message" />
+
+</div>
+
