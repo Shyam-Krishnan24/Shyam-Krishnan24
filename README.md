@@ -367,7 +367,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 
 ## 🤝 LET'S CONNECT
 
-<p>Open to exciting opportunities, collaborations, and conversations around technology and innovation.</p>
+<p><em>Open to exciting opportunities, collaborations, and conversations around technology and innovation.</p> </em>
 
 <a href="mailto:r.shyamkrishnan24@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
