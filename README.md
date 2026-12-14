@@ -287,6 +287,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/r-shyaam-krishnan/)
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
+[![Naukri](https://img.shields.io/badge/naukri-275DF5?style=for-the-badge&logo=naukri&logoColor=white)](https://www.naukri.com/mnjuser/profile?id=&altresid)
 
 ---
 
