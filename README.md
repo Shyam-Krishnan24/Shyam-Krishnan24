@@ -322,6 +322,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 - 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan/)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
 - 🎮 **Discord:** [shyaam2412](https://discord.com/users/1483503647173251205)
+- 💼 **Naukri:** [My Naukri Profile](https://www.naukri.com/mnjuser/profile?id=&altresid)
 
 ---
 
