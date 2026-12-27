@@ -8,6 +8,11 @@
 <h4 align="center">
   🚀 Open to Internships  |  🚀 Open to Work
 </h4>
+<p align="center">
+  🌐 <a href="https://shyaamkrishnan.pages.dev/">
+    <strong>My Portfolio Website</strong>
+  </a>
+</p>
 
 ---
 
@@ -286,7 +291,10 @@ Developed a browser-based learning extension to overcome language barriers in on
 ## 🌐 Socials:
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/r-shyaam-krishnan/)
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:r.shyamkrishnan24@gmail.com)
-[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
+<a href="https://shyaamkrishnan.pages.dev/">
+  <img src="https://i.pinimg.com/736x/f2/dd/e4/f2dde427346ea692c8787992c64eca54.jpg"
+       width="48" height="48" alt="RSK Portfolio" />
+</a>[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1483503647173251205)
 [![Naukri](./assets/naukri.png)](https://www.naukri.com/mnjuser/profile?id=&altresid)
 
 ---
@@ -319,6 +327,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 ## 📫 Contact Me
 
 - 📧 **Email:** [r.shyamkrishnan24@gmail.com](mailto:r.shyamkrishnan24@gmail.com)
+- 🌐 Portfolio: [shyaamkrishnan.dev](https://shyaamkrishnan.pages.dev/)
 - 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan/)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
 - 🎮 **Discord:** [shyaam2412](https://discord.com/users/1483503647173251205)
@@ -376,6 +385,9 @@ Developed a browser-based learning extension to overcome language barriers in on
 </a>
 <a href="https://www.linkedin.com/in/r-shyaam-krishnan/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://shyaamkrishnan.pages.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=data:image/png;base64,YOUR_RSK_LOGO_BASE64&logoColor=white" />
 </a>
 <a href="https://discord.com/users/1483503647173251205">
   <img src="https://img.shields.io/badge/Discord-Let's%20Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
