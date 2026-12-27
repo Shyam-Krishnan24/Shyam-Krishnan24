@@ -324,6 +324,7 @@ Developed a browser-based learning extension to overcome language barriers in on
 ## 📫 Contact Me
 
 - 📧 **Email:** [r.shyamkrishnan24@gmail.com](mailto:r.shyamkrishnan24@gmail.com)
+- 🌐 Portfolio: [shyaamkrishnan.dev](https://shyaamkrishnan.pages.dev/)
 - 💼 **LinkedIn:** [R. SHYAAM KRISHNAN](https://www.linkedin.com/in/r-shyaam-krishnan/)
 - 💻 **GitHub:** [Shyam-Krishnan24](https://github.com/Shyam-Krishnan24)
 - 🎮 **Discord:** [shyaam2412](https://discord.com/users/1483503647173251205)
