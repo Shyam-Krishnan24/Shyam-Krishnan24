@@ -386,6 +386,9 @@ Developed a browser-based learning extension to overcome language barriers in on
 <a href="https://www.linkedin.com/in/r-shyaam-krishnan/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+<a href="https://shyaamkrishnan.pages.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=data:image/png;base64,YOUR_RSK_LOGO_BASE64&logoColor=white" />
+</a>
 <a href="https://discord.com/users/1483503647173251205">
   <img src="https://img.shields.io/badge/Discord-Let's%20Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
