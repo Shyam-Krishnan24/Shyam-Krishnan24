@@ -10,7 +10,7 @@
 </h4>
 <p align="center">
   🌐 <a href="https://shyaamkrishnan.pages.dev/">
-    <strong>Visit My Portfolio</strong>
+    <strong>My Portfolio Website</strong>
   </a>
 </p>
 
